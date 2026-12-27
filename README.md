@@ -45,5 +45,7 @@ An educational platform for programming practice and online coding assessments.
  
 🌐 Connect With Me
 - GitHub: [@sanjana-erra](https://github.com/sanjana-erra)
+- portfolio link: https://sanjana-portfolio-sepia.vercel.app
+- linkedin: https://www.linkedin.com/in/sanjanaerra
 
 *Building, learning, and growing through technology.*
